@@ -1,0 +1,7 @@
+__pycache__/
+*.md
+*.py
+pico/
+results*
+*.sh
+*test*
