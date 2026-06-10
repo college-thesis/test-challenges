@@ -1,7 +1,6 @@
 __pycache__/
-*.md
-*.py
 pico/
+**/solve.py
 results*
 *.sh
 *test*
